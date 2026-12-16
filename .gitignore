@@ -1,0 +1,17 @@
+# data and generated files are not part of the repository
+data/
+inputs/
+sample/
+clinical/
+gene/
+H&E/
+validation/
+work/
+output/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+Rplots.pdf
+.DS_Store
+.ipynb_checkpoints/
